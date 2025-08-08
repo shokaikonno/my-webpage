@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>株式会社今野商会 | ドローン赤外線点検サービス</title>
+    <!-- TailwindCSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.png" />
+    <!-- Custom Styles -->
+    <style>
+        /* Smooth scroll for anchor links */
+        html { scroll-behavior: smooth; }
+        /* Hero background gradient */
+        .hero-bg {
+            background: linear-gradient(135deg, rgba(255,95,60,0.9) 0%, rgba(0,112,201,0.9) 100%), url('hero.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans">
+    <!-- Header / Navigation -->
+    <header class="fixed w-full z-50 shadow-md bg-white">
+        <div class="container mx-auto flex items-center justify-between py-3 px-4">
+            <a href="#top" class="flex items-center space-x-2">
+                <img src="logo.png" alt="今野商会ロゴ" class="w-10 h-10" />
+                <span class="font-semibold text-lg">株式会社今野商会</span>
+            </a>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#services" class="hover:text-orange-500">サービス</a>
+                <a href="#about" class="hover:text-orange-500">私たちについて</a>
+                <a href="#pricing" class="hover:text-orange-500">料金プラン</a>
+                <a href="#contact" class="hover:text-orange-500">お問い合わせ</a>
+            </nav>
+            <button id="menuBtn" class="md:hidden focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="md:hidden hidden bg-white shadow-md">
+            <div class="flex flex-col space-y-2 p-4">
+                <a href="#services" class="py-2 border-b hover:text-orange-500">サービス</a>
+                <a href="#about" class="py-2 border-b hover:text-orange-500">私たちについて</a>
+                <a href="#pricing" class="py-2 border-b hover:text-orange-500">料金プラン</a>
+                <a href="#contact" class="py-2 hover:text-orange-500">お問い合わせ</a>
+            </div>
+        </div>
+    </header>
+    <!-- Hero Section -->
+    <section id="top" class="hero-bg flex items-center justify-center h-screen pt-16">
+        <div class="text-center text-white max-w-2xl px-4">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">
+                ドローン赤外線点検で未来を守る
+            </h1>
+            <p class="text-lg md:text-xl mb-8">
+                サーモカメラによる高精度な点検・調査と美しい空撮映像で、<br class="hidden sm:block" />
+                設備やインフラの安心安全をサポートします。
+            </p>
+            <a href="#contact" class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-md text-lg shadow-lg transition-colors">お問い合わせ</a>
+        </div>
+    </section>
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">サービス</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Thermal Inspection -->
+                <div class="bg-gray-100 rounded-2xl shadow-md p-6">
+                    <h3 class="text-xl font-semibold mb-4 flex items-center">赤外線点検<span class="ml-2 text-sm text-white bg-orange-500 px-2 py-0.5 rounded-md">メイン</span></h3>
+                    <p class="mb-4">最新の赤外線サーモカメラとドローンを活用して設備の劣化や異常を高精度に検出します。</p>
+                    <ul class="list-disc list-inside space-y-1 text-sm">
+                        <li>太陽光パネル O&M（ホットスポット検出）</li>
+                        <li>建物診断（雨漏り・断熱欠損検査）</li>
+                        <li>電気・受変電設備（ΔTによる危険度ランク）</li>
+                        <li>工場設備・配管（熱ロス・詰まり可視化）</li>
+                        <li>災害・緊急対応支援（夜間対応）</li>
+                        <li>定期サーモ巡回プラン（サブスク）</li>
+                    </ul>
+                </div>
+                <!-- Aerial Photography -->
+                <div class="bg-gray-100 rounded-2xl shadow-md p-6">
+                    <h3 class="text-xl font-semibold mb-4">空撮サービス</h3>
+                    <p class="mb-4">高解像度カメラを搭載したドローンで、イベントやプロモーション、建築・工場施設などの空撮を実施します。</p>
+                    <ul class="list-disc list-inside space-y-1 text-sm">
+                        <li>プロモーション映像・写真撮影</li>
+                        <li>工事・点検現場の記録</li>
+                        <li>施設・土地の俯瞰写真</li>
+                        <li>3D モデリング用撮影</li>
+                    </ul>
+                </div>
+                <!-- Additional Drone Services -->
+                <div class="bg-gray-100 rounded-2xl shadow-md p-6">
+                    <h3 class="text-xl font-semibold mb-4">その他ドローンビジネス</h3>
+                    <p class="mb-4">ドローン技術を活用した新しいサービスを提供しています。</p>
+                    <ul class="list-disc list-inside space-y-1 text-sm">
+                        <li>防犯・監視用巡回ドローン</li>
+                        <li>災害時救援物資運搬</li>
+                        <li>インフラ設備の遠隔監視</li>
+                        <li>3D 地図作成・GIS データ取得</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">私たちについて</h2>
+            <div class="flex flex-col md:flex-row items-center md:space-x-8">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+                    <img src="thermal.jpg" alt="サーモグラフィのイメージ" class="rounded-2xl shadow-md" />
+                </div>
+                <div class="md:w-1/2">
+                    <p class="mb-4">株式会社今野商会は、管工機材・住宅設備機器・空調資材の卸売りを生業としており、そのノウハウを活かしたドローンサービスを提供しています。赤外線サーモグラフィによる点検を中心に、空撮や監視、3D モデリングなど幅広いソリューションを展開し、お客様の安心・安全と業務効率向上に貢献します。</p>
+                    <p class="mb-4">所在地: 埼玉県熊谷市上之３１２－２</p>
+                    <p class="mb-4">電話: 000-0000-0000</p>
+                    <p class="mb-4">メール: <a href="mailto:takato@konnoshokai.co.jp" class="text-blue-600 underline">takato@konnoshokai.co.jp</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">料金プラン</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Basic Plan -->
+                <div class="border rounded-2xl p-6 shadow-md flex flex-col">
+                    <h3 class="text-xl font-semibold mb-4">ライトプラン</h3>
+                    <p class="text-3xl font-bold mb-4 text-orange-600">¥50,000〜</p>
+                    <p class="mb-6">ドローン赤外線点検 1時間・レポート付き。小規模施設向け。</p>
+                    <ul class="list-disc list-inside mb-6 space-y-1 text-sm flex-1">
+                        <li>赤外線撮影 & ホットスポット検出</li>
+                        <li>簡易報告書（写真・温度差）</li>
+                        <li>現場説明 30 分</li>
+                    </ul>
+                    <a href="#contact" class="mt-auto bg-orange-500 hover:bg-orange-600 text-white px-4 py-2 rounded-md text-center">お問い合わせ</a>
+                </div>
+                <!-- Standard Plan -->
+                <div class="border rounded-2xl p-6 shadow-md flex flex-col">
+                    <h3 class="text-xl font-semibold mb-4">スタンダードプラン</h3>
+                    <p class="text-3xl font-bold mb-4 text-orange-600">¥100,000〜</p>
+                    <p class="mb-6">赤外線点検 3時間・空撮付き。中規模施設や太陽光パネル群に最適。</p>
+                    <ul class="list-disc list-inside mb-6 space-y-1 text-sm flex-1">
+                        <li>赤外線・可視光複合撮影</li>
+                        <li>詳細レポート（座標付き一覧表）</li>
+                        <li>空撮映像編集ハイライト</li>
+                        <li>定期巡回プラン提案</li>
+                    </ul>
+                    <a href="#contact" class="mt-auto bg-orange-500 hover:bg-orange-600 text-white px-4 py-2 rounded-md text-center">お問い合わせ</a>
+                </div>
+                <!-- Premium Plan -->
+                <div class="border rounded-2xl p-6 shadow-md flex flex-col">
+                    <h3 class="text-xl font-semibold mb-4">プレミアムプラン</h3>
+                    <p class="text-3xl font-bold mb-4 text-orange-600">¥150,000〜</p>
+                    <p class="mb-6">大規模設備や工場向けのトータルサポートプラン。カスタマイズ可能。</p>
+                    <ul class="list-disc list-inside mb-6 space-y-1 text-sm flex-1">
+                        <li>長時間赤外線点検 & 解析</li>
+                        <li>3D モデリング & CAD データ提供</li>
+                        <li>コンサルティングレポート</li>
+                        <li>緊急対応サポート</li>
+                    </ul>
+                    <a href="#contact" class="mt-auto bg-orange-500 hover:bg-orange-600 text-white px-4 py-2 rounded-md text-center">お問い合わせ</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4 max-w-2xl">
+            <h2 class="text-3xl font-bold text-center mb-8">お問い合わせ</h2>
+            <p class="text-center mb-6">ご依頼・ご相談はこちらからお気軽にお問い合わせください。</p>
+            <form id="contactForm" class="space-y-4">
+                <div>
+                    <label for="name" class="block mb-1 font-medium">お名前<span class="text-red-500">*</span></label>
+                    <input type="text" id="name" name="name" required class="w-full border rounded-md px-3 py-2" />
+                </div>
+                <div>
+                    <label for="email" class="block mb-1 font-medium">メールアドレス<span class="text-red-500">*</span></label>
+                    <input type="email" id="email" name="email" required class="w-full border rounded-md px-3 py-2" />
+                </div>
+                <div>
+                    <label for="phone" class="block mb-1 font-medium">電話番号</label>
+                    <input type="tel" id="phone" name="phone" class="w-full border rounded-md px-3 py-2" />
+                </div>
+                <div>
+                    <label for="message" class="block mb-1 font-medium">お問い合わせ内容<span class="text-red-500">*</span></label>
+                    <textarea id="message" name="message" rows="5" required class="w-full border rounded-md px-3 py-2"></textarea>
+                </div>
+                <div class="text-center">
+                    <button type="submit" class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-md">送信</button>
+                </div>
+            </form>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-200 py-6">
+        <div class="container mx-auto px-4 text-center">
+            <p>© 2025 株式会社今野商会. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <!-- Mobile Menu Toggle Script -->
+    <script>
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        // Contact form handler: use mailto to send email without server
+        const contactForm = document.getElementById('contactForm');
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const message = document.getElementById('message').value;
+            const subject = encodeURIComponent('お問い合わせ');
+            const body = encodeURIComponent(
+                `【お名前】: ${name}\n【メールアドレス】: ${email}\n【電話番号】: ${phone}\n【お問い合わせ内容】: ${message}`
+            );
+            window.location.href = `mailto:takato@konnoshokai.co.jp?subject=${subject}&body=${body}`;
+        });
+    </script>
+</body>
+</html>
